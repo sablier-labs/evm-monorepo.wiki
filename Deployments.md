@@ -29,6 +29,7 @@ deployed (with tests passing both with and without IR enabled).
 ### Deploy `SablierV2Comptroller`
 
 ```shell
+FOUNDRY_PROFILE=optimized \
 forge script script/DeployComptroller.s.sol \
   --broadcast \
   --rpc-url goerli \
@@ -42,6 +43,7 @@ forge script script/DeployComptroller.s.sol \
 You should replace the placeholders with the actual arguments you want to pass.
 
 ```shell
+FOUNDRY_PROFILE=optimized \
 forge script script/DeployLockupDynamic.s.sol \
   --broadcast \
   --rpc-url goerli \
@@ -58,6 +60,7 @@ forge script script/DeployLockupDynamic.s.sol \
 You should replace the placeholders with the actual arguments you want to pass.
 
 ```shell
+FOUNDRY_PROFILE=optimized \
 forge script script/DeployLockupLinear.s.sol \
   --broadcast \
   --rpc-url goerli \
@@ -71,6 +74,7 @@ forge script script/DeployLockupLinear.s.sol \
 ### Deploy All Contracts
 
 ```shell
+FOUNDRY_PROFILE=optimized \
 forge script script/DeployCore.s.sol \
   --broadcast \
   --rpc-url goerli \
