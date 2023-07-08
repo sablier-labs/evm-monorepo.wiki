@@ -1,12 +1,10 @@
-The contracts can be deployed with the deployment scripts available in the [`script`](../script) directory.
-
-To run the scripts, you need to have your environment variables correctly set up, as explained in the
-[CONTRIBUTING](../CONTRIBUTING.md) guide.
+The contracts can be deployed with the deployment scripts available in the [`script`](../script) directory. To run the scripts, you need to have your environment variables correctly set up, as explained in the
+[CONTRIBUTING](https://github.com/sablier-labs/v2-core/blob/main/CONTRIBUTING.md) guide.
 
 The examples below deploy to the Goerli testnet, but you can pick any other chain defined under the `[rpc_endpoints]`
 section in [`foundry.toml`](../foundry.toml).
 
-If you want to deploy to a local development chain, you can spin up an instance of
+To deploy to a local development chain, you can spin up an instance of
 [Anvil](https://book.getfoundry.sh/anvil).
 
 ## Via IR
