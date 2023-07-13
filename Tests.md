@@ -8,6 +8,11 @@ Tests are organized into four categories:
 4. Fork: complex tests that run against an Ethereum Mainnet fork, which ensure that the protocol works with deployed
    ERC-20 assets.
 
+Unit and integration tests are further divided into two sub-categories:
+
+1. Concrete: standard deterministic unit tests that take no inputs and run the exact same test every time
+2. Fuzz: non-deterministic tests with random inputs fuzzed by Foundry
+
 ## Running
 
 You can run all tests with this command:
