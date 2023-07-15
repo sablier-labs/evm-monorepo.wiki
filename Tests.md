@@ -44,13 +44,15 @@ example demonstrates how to test the contract containing all tests for the `crea
 forge test --match-contract CreateWithRange
 ```
 
-## State Trees
+## Branching Tree Technique
 
-You may notice that some test files are accompanied by a corresponding `.tree` file. The goal with this is to structure
+You may notice that some test files are accompanied by `.tree` files. The goal is to structure
 the tests within a tree in which the parent nodes represent specific state conditions that govern the smart contract's
 behavior, while the leaves signify the conditions being tested.
 
-To replicate the tree in Solidity, we use modifiers following the naming pattern `when<Condition>`.
+To mirror the tree in Solidity, we use modifiers following the naming pattern `when<Condition>`.
+
+We've explained the Branching Tree Technique in detail in this [Twitter thread](https://twitter.com/PaulRBerg/status/1679914755014942720).
 
 ## Sharing
 
