@@ -10,7 +10,7 @@ Tests are organized into four categories:
 
 Unit and integration tests are further divided into two sub-categories:
 
-1. Concrete: standard deterministic unit tests that take no inputs and run the exact same test every time
+1. Concrete: standard deterministic tests that take no inputs and run the exact same test every time
 2. Fuzz: non-deterministic tests with random inputs fuzzed by Foundry
 
 ## Running
