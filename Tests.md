@@ -48,11 +48,16 @@ forge test --match-contract CreateWithRange
 
 You may notice that some test files are accompanied by `.tree` files. The goal is to structure
 the tests within a tree in which the parent nodes represent specific state conditions that govern the smart contract's
-behavior, while the leaves signify the conditions being tested.
+behavior, while the leaves represent the conditions being tested.
 
-To mirror the tree in Solidity, we use modifiers following the naming pattern `when<Condition>`.
+To mirror the tree in Solidity, we use modifiers following the naming pattern `when<Condition>` and `given<Condition`>
 
-We've explained the Branching Tree Technique in detail in this [Twitter thread](https://twitter.com/PaulRBerg/status/1679914755014942720).
+The Branching Tree Technique is explained in detail here:
+
+- [Twitter: Branching Tree Technique](https://twitter.com/PaulRBerg/status/1682346315806539776)
+- [Twitter: Sablier V2 is live](https://twitter.com/PaulRBerg/status/1679914736950050816)
+- [EthCC 2023](https://prberg.com/presentations/ethcc-2023/)
+- [Spearbit seminar](https://prberg.com/presentations/spearbit-2023/)
 
 ## Sharing
 
