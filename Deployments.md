@@ -1,7 +1,7 @@
 The contracts can be deployed with the deployment scripts available in the [`script`](../script) directory. To run the scripts, you need to have your environment variables correctly set up, as explained in the
 [CONTRIBUTING](https://github.com/sablier-labs/v2-core/blob/main/CONTRIBUTING.md) guide.
 
-The examples below deploy to the Goerli testnet, but you can pick any other chain defined under the `[rpc_endpoints]`
+The examples below deploy to the Sepolia testnet, but you can pick any other chain defined under the `[rpc_endpoints]`
 section in [`foundry.toml`](../foundry.toml).
 
 To deploy to a local development chain, you can spin up an instance of
@@ -10,7 +10,7 @@ To deploy to a local development chain, you can spin up an instance of
 ## Via IR
 
 The contracts are deployed to production with
-[`--via-ir`](https://docs.soliditylang.org/en/v0.8.19/ir-breaking-changes.html) enabled.
+[`--via-ir`](https://docs.soliditylang.org/en/v0.8.23/ir-breaking-changes.html) enabled.
 
 Using the Via IR compilation pipeline enables a host of powerful optimizations, albeit at the expense of significantly
 slower compilation times, which can hinder local development efficiency. However, it is crucial to test our contracts
@@ -30,7 +30,7 @@ deployed (with tests passing both with and without IR enabled).
 FOUNDRY_PROFILE=optimized \
 forge script script/DeployComptroller.s.sol \
   --broadcast \
-  --rpc-url goerli \
+  --rpc-url sepolia\
   --sig "run(address)" \
   --verify \
   ADMIN_ADDRESS
@@ -44,7 +44,7 @@ You should replace the placeholders with the actual arguments you want to pass.
 FOUNDRY_PROFILE=optimized \
 forge script script/DeployLockupDynamic.s.sol \
   --broadcast \
-  --rpc-url goerli \
+  --rpc-url sepolia \
   --sig "run(address,address,address,uint256)" \
   --verify \
   ADMIN_ADDRESS \
@@ -61,7 +61,7 @@ You should replace the placeholders with the actual arguments you want to pass.
 FOUNDRY_PROFILE=optimized \
 forge script script/DeployLockupLinear.s.sol \
   --broadcast \
-  --rpc-url goerli \
+  --rpc-url sepolia \
   --sig "run(address,address,address)" \
   --verify \
   ADMIN_ADDRESS \
@@ -75,7 +75,7 @@ forge script script/DeployLockupLinear.s.sol \
 FOUNDRY_PROFILE=optimized \
 forge script script/DeployCore.s.sol \
   --broadcast \
-  --rpc-url goerli \
+  --rpc-url sepolia \
   --sig "run(address,address,uint256)" \
   --verify \
   ADMIN_ADDRESS \
