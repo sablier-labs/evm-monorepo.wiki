@@ -24,6 +24,21 @@ deployed (with tests passing both with and without IR enabled).
 
 ## Scripts
 
+### Deploy Core
+
+You should replace the version with the latest value from `package.json`:
+
+```shell
+FOUNDRY_PROFILE=optimized \
+forge script script/DeployCore.s.sol \
+  --broadcast \
+  --rpc-url sepolia \
+  --sig "run(address,uint256)" \
+  --verify \
+  ADMIN_ADDRESS \
+  MAX_SEGMENT_COUNT
+```
+
 ### Deploy `SablierV2Comptroller`
 
 ```shell
