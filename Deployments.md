@@ -1,8 +1,8 @@
-The contracts can be deployed with the deployment scripts available in the [`script`](../script) directory. To run the scripts, you need to have your environment variables correctly set up, as explained in the
+The contracts can be deployed with the deployment scripts available in the [`script`](https://github.com/sablier-labs/v2-core/tree/main/script) directory. To run the scripts, you need to have your environment variables correctly set up, as explained in the
 [CONTRIBUTING](https://github.com/sablier-labs/v2-core/blob/main/CONTRIBUTING.md) guide.
 
 The examples below deploy to the Sepolia testnet, but you can pick any other chain defined under the `[rpc_endpoints]`
-section in [`foundry.toml`](../foundry.toml).
+section in [`foundry.toml`](https://github.com/sablier-labs/v2-core/blob/main/foundry.toml).
 
 To deploy to a local development chain, you can spin up an instance of
 [Anvil](https://book.getfoundry.sh/anvil).
