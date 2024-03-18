@@ -13,7 +13,7 @@ $ forge build
 Build the contracts using the optimized profile:
 
 ```shell
-$ pnpm build:optimized
+$ bun build:optimized
 ```
 
 This will compile the contracts with the [`--via-ir`](./Tests.md#via-ir) flag enabled.
@@ -24,7 +24,7 @@ Build the contracts with the [SMTChecker](https://docs.soliditylang.org/en/v0.8.
 ignoring any warnings due to the use of assembly blocks:
 
 ```shell
-$ pnpm build:smt
+$ bun build:smt
 ```
 
 This will attempt to formally prove the correctness of the contracts by trying to break invariants (e.g. by finding
@@ -51,7 +51,7 @@ $ forge fmt
 Get a gas report:
 
 ```shell
-$ pnpm gas:report
+$ bun gas:report
 ```
 
 ## Gas Report Optimized
@@ -59,7 +59,7 @@ $ pnpm gas:report
 Get a gas report for the optimized version of the contracts:
 
 ```shell
-$ pnpm gas:report:optimized
+$ bun gas:report:optimized
 ```
 
 ## Gas Snapshot
@@ -67,7 +67,7 @@ $ pnpm gas:report:optimized
 Take a gas snapshot:
 
 ```shell
-$ pnpm gas:snapshot
+$ bun gas:snapshot
 ```
 
 ## Gas Snapshot Optimized
@@ -75,7 +75,7 @@ $ pnpm gas:snapshot
 Take a gas snapshot against the optimized version of the contracts:
 
 ```shell
-$ pnpm gas:snapshot:optimized
+$ bun gas:snapshot:optimized
 ```
 
 ## Lint
@@ -83,7 +83,7 @@ $ pnpm gas:snapshot:optimized
 Lint the entire code base (Solidity + other files):
 
 ```shell
-$ pnpm lint
+$ bun lint
 ```
 
 ## Lint Sol
@@ -91,7 +91,7 @@ $ pnpm lint
 Lint the contracts:
 
 ```shell
-$ pnpm lint:sol
+$ bun lint:sol
 ```
 
 ## Test
@@ -99,7 +99,7 @@ $ pnpm lint:sol
 Run the tests:
 
 ```shell
-$ pnpm test
+$ bun test
 ```
 
 ## Test Optimized
@@ -107,7 +107,7 @@ $ pnpm test
 Run the tests against the optimized version of the contracts:
 
 ```shell
-$ pnpm test:optimized
+$ bun test:optimized
 ```
 
 ## Other
