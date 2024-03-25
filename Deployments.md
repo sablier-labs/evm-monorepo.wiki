@@ -26,8 +26,6 @@ deployed (with tests passing both with and without IR enabled).
 
 ### Deploy All Contracts
 
-You should replace the version with the latest value from `package.json`:
-
 ```shell
 FOUNDRY_PROFILE=optimized \
 forge script script/DeployCore.s.sol \
