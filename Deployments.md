@@ -24,7 +24,7 @@ deployed (with tests passing both with and without IR enabled).
 
 ## Scripts
 
-### Deploy Core
+### Deploy All Contracts
 
 You should replace the version with the latest value from `package.json`:
 
@@ -33,10 +33,10 @@ FOUNDRY_PROFILE=optimized \
 forge script script/DeployCore.s.sol \
   --broadcast \
   --rpc-url sepolia \
-  --sig "run(address,uint256)" \
+  --sig "run(address)" \
   --verify \
-  ADMIN_ADDRESS \
-  MAX_SEGMENT_COUNT
+  --etherscan-api-key $API_KEY_ETHERSCAN \
+  ADMIN_ADDRESS
 ```
 
 ### Deploy `SablierV2Comptroller`
@@ -45,9 +45,10 @@ forge script script/DeployCore.s.sol \
 FOUNDRY_PROFILE=optimized \
 forge script script/DeployComptroller.s.sol \
   --broadcast \
-  --rpc-url sepolia\
+  --rpc-url sepolia \
   --sig "run(address)" \
   --verify \
+  --etherscan-api-key $API_KEY_ETHERSCAN \
   ADMIN_ADDRESS
 ```
 
@@ -60,12 +61,12 @@ FOUNDRY_PROFILE=optimized \
 forge script script/DeployLockupDynamic.s.sol \
   --broadcast \
   --rpc-url sepolia \
-  --sig "run(address,address,address,uint256)" \
+  --sig "run(address,address,address)" \
   --verify \
+  --etherscan-api-key $API_KEY_ETHERSCAN \
   ADMIN_ADDRESS \
   COMPTROLLER_ADDRESS \
-  NFT_DESCRIPTOR_ADDRESS \
-  MAX_SEGMENT_COUNT
+  NFT_DESCRIPTOR_ADDRESS
 ```
 
 ### Deploy `SablierV2LockupLinear`
@@ -79,21 +80,8 @@ forge script script/DeployLockupLinear.s.sol \
   --rpc-url sepolia \
   --sig "run(address,address,address)" \
   --verify \
+  --etherscan-api-key $API_KEY_ETHERSCAN \
   ADMIN_ADDRESS \
   COMPTROLLER_ADDRESS \
   NFT_DESCRIPTOR_ADDRESS
-```
-
-### Deploy All Contracts
-
-```shell
-FOUNDRY_PROFILE=optimized \
-forge script script/DeployCore.s.sol \
-  --broadcast \
-  --rpc-url sepolia \
-  --sig "run(address,address,uint256)" \
-  --verify \
-  ADMIN_ADDRESS \
-  NFT_DESCRIPTOR_ADDRESS \
-  MAX_SEGMENT_COUNT
 ```
