@@ -1,1 +1,1 @@
-The deployment guide has been moved to our [official documentation site](https://v2-docs-t6umhqmj6-sablier.vercel.app/contracts/v2/guides/custom-deployments#deployment-guide). Please refer to the updated version there.
+The deployment guide has been moved to our [official documentation site](https://v2-docs-t6umhqmj6-sablier.vercel.app/contracts/v2/guides/custom-deployments). Please refer to the updated version there.
