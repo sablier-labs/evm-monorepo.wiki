@@ -1,6 +1,6 @@
-# V2 Core
+# Lockup
 
-Welcome to the V2 Core wiki home page!
+Welcome to the Lockup wiki home page!
 
 - [Commands](./Commands): overview of available CLI commands
 - [Deployments](./Deployments): guidance on how the contracts have been deployed
