@@ -5,7 +5,7 @@ This is a list of the most frequently needed commands.
 Build the contracts using the default profile:
 
 ```shell
-$ forge build
+$ bun run build
 ```
 
 ## Build Optimized
@@ -13,7 +13,7 @@ $ forge build
 Build the contracts using the optimized profile:
 
 ```shell
-$ bun build:optimized
+$ bun run build:optimized
 ```
 
 This will compile the contracts with the [`--via-ir`](./Tests.md#via-ir) flag enabled.
