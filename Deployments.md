@@ -1,1 +1,0 @@
-The deployment guide has been moved to our [official documentation site](https://docs.sablier.com/guides/custom-deployments). Please refer to the updated version there.
