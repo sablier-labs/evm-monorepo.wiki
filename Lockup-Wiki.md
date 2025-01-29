@@ -1,5 +1,3 @@
-# Lockup
-
 Welcome to the Lockup wiki home page!
 
 - [Commands](./Commands): overview of available CLI commands
