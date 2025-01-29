@@ -8,6 +8,14 @@ Install node dependencies using the bun lockfile:
 bun install --frozen-lockfile
 ```
 
+## Clean
+
+Delete the old artifacts and cache directories:
+
+```shell
+bun run clean
+```
+
 ## Build
 
 Build contracts using the default profile:
@@ -46,22 +54,6 @@ Run tests against the optimized version of the contracts:
 bun run test:optimized
 ```
 
-## Clean
-
-Delete the build artifacts and cache directories:
-
-```shell
-bun run clean
-```
-
-## Gas Benchmarks
-
-Get a Gas benchmark report for all the functions:
-
-```shell
-bun run benchmark
-```
-
 ## Lint
 
 Lint the entire code base (Solidity + other files):
@@ -74,6 +66,14 @@ Lint only the contracts:
 
 ```shell
 bun run lint:sol:fix
+```
+
+## Gas Benchmarks
+
+Get a Gas benchmark report for all the functions:
+
+```shell
+bun run benchmark
 ```
 
 ## Others
