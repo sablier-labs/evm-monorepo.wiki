@@ -1,5 +1,3 @@
-# Introduction
-
 Tests are organized into four categories:
 
 1. Unit: simple tests that check the behavior of individual functions against a local EVM.
