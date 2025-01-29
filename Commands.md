@@ -1,30 +1,32 @@
-This is a list of the most frequently needed commands.
+This is a list of the most useful commands.
+
+## Install Dependencies
+
+Install node dependencies using the bun lockfile:
+
+```shell
+bun install --frozen-lockfile
+```
 
 ## Build
 
-Build the contracts using the default profile:
+Build contracts using the default profile:
 
 ```shell
-$ bun run build
+bun run build
 ```
 
-## Build Optimized
-
-Build the contracts using the optimized profile:
+Build contracts using the optimized profile, to compile the contracts with the [`--via-ir`](https://docs.soliditylang.org/en/latest/ir-breaking-changes.html) flag enabled:
 
 ```shell
-$ bun run build:optimized
+bun run build:optimized
 ```
 
-This will compile the contracts with the [`--via-ir`](https://docs.soliditylang.org/en/latest/ir-breaking-changes.html) flag enabled.
-
-## Build SMT
-
-Build the contracts with the [SMTChecker](https://docs.soliditylang.org/en/v0.8.18/smtchecker.html) enabled, while
+Build contracts using smt profile, to compile the contracts with the [SMTChecker](https://docs.soliditylang.org/en/v0.8.18/smtchecker.html) enabled, while
 ignoring any warnings due to the use of assembly blocks:
 
 ```shell
-$ bun build:smt
+bun run build:smt
 ```
 
 This will attempt to formally prove the correctness of the contracts by trying to break invariants (e.g. by finding
@@ -35,47 +37,15 @@ failing `assert` statements).
 Delete the build artifacts and cache directories:
 
 ```shell
-$ forge clean
+bun run clean
 ```
 
-## Format
+## Gas Benchmarks
 
-Format the code:
-
-```shell
-$ forge fmt
-```
-
-## Gas Report
-
-Get a gas report:
+Get a Gas benchmark report for all the functions:
 
 ```shell
-$ bun gas:report
-```
-
-## Gas Report Optimized
-
-Get a gas report for the optimized version of the contracts:
-
-```shell
-$ bun gas:report:optimized
-```
-
-## Gas Snapshot
-
-Take a gas snapshot:
-
-```shell
-$ bun gas:snapshot
-```
-
-## Gas Snapshot Optimized
-
-Take a gas snapshot against the optimized version of the contracts:
-
-```shell
-$ bun gas:snapshot:optimized
+bun run benchmark
 ```
 
 ## Lint
@@ -83,33 +53,29 @@ $ bun gas:snapshot:optimized
 Lint the entire code base (Solidity + other files):
 
 ```shell
-$ bun lint
+bun run lint:fix
 ```
 
-## Lint Sol
-
-Lint the contracts:
+Lint only the contracts:
 
 ```shell
-$ bun lint:sol
+bun run lint:sol:fix
 ```
 
-## Test
+## Tests
 
-Run the tests:
+Run tests using the default profile:
 
 ```shell
-$ bun test
+bun run test
 ```
 
-## Test Optimized
-
-Run the tests against the optimized version of the contracts:
+Run tests against the optimized version of the contracts:
 
 ```shell
-$ bun test:optimized
+bun run test:optimized
 ```
 
-## Other
+## Others
 
-There are many other commands available in Foundry. Check out the [Foundry Book](https://book.getfoundry.sh/)!
+You can find the list of all available commands in [`package.json`](https://github.com/sablier-labs/lockup/blob/main/package.json). If you are interested into looking available forge commands, head out to the [forge book](https://book.getfoundry.sh/reference/cli/forge).
