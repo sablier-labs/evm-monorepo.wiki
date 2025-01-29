@@ -32,6 +32,20 @@ bun run build:smt
 This will attempt to formally prove the correctness of the contracts by trying to break invariants (e.g. by finding
 failing `assert` statements).
 
+## Tests
+
+Run tests using the default profile:
+
+```shell
+bun run test
+```
+
+Run tests against the optimized version of the contracts:
+
+```shell
+bun run test:optimized
+```
+
 ## Clean
 
 Delete the build artifacts and cache directories:
@@ -60,20 +74,6 @@ Lint only the contracts:
 
 ```shell
 bun run lint:sol:fix
-```
-
-## Tests
-
-Run tests using the default profile:
-
-```shell
-bun run test
-```
-
-Run tests against the optimized version of the contracts:
-
-```shell
-bun run test:optimized
 ```
 
 ## Others
