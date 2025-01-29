@@ -16,7 +16,7 @@ Build the contracts using the optimized profile:
 $ bun run build:optimized
 ```
 
-This will compile the contracts with the [`--via-ir`](./Tests.md#via-ir) flag enabled.
+This will compile the contracts with the [`--via-ir`](https://docs.soliditylang.org/en/latest/ir-breaking-changes.html) flag enabled.
 
 ## Build SMT
 
