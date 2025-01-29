@@ -3,7 +3,7 @@ Welcome to the Lockup wiki home page!
 ## Sections
 
 - [Commands](./Commands): An overview of popular bun commands
-- [Tests](./Tests): guidance on how to navigate the tests
+- [Tests](./Tests): A guidance on how to navigate through the tests
 
 ## Deployments
 
